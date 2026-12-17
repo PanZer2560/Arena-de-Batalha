@@ -1,0 +1,9 @@
+# Clone your repo and copy archives into it
+git clone https://github.com/PanZer2560/Arena-de-Batalha.git
+cp /path/to/archives/* Arena-de-Batalha/
+cd YOUR_REPO
+
+# Stage all files, commit, and push in one go
+git add .
+git commit -m "Add archive files"
+git push origin main   
